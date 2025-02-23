@@ -55,7 +55,7 @@ app.get('/example', (req, res, next) => {
   }
 });
 
-// Centralized Error Handler Middleware (Minimal & Correct)
+// Centralized Error Response Middleware (Minimal & Correct)
 app.use((err, req, res, next) => {
   res.status(err.status || err.statusCode || 500).json(err);
 });

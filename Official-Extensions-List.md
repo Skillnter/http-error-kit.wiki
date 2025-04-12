@@ -1,18 +1,26 @@
 The WTHek ecosystem extends http-error-kit with official plugins designed to simplify error handling across different frameworks and libraries.
 
 ## 📌 Official Extensions
-1. [@wthek/express-middleware](https://www.npmjs.com/package/@wthek/express-middleware)
 
-Express.js middleware for handling API errors consistently using `http-error-kit`.
+### Middlewares
+
+Middlewares for handling API errors consistently using `http-error-kit`.
 * Ensures correct statusCode and structured API responses.
 * Uses global error formatters for seamless integration.
 * Easy-to-use middleware for any Express.js project.
 
-**Install:**
+1. Middleware for Express: [@wthek/express-middleware](https://www.npmjs.com/package/@wthek/express-middleware)
 
 ```sh
-npm install @wthek/express-middleware
+npm install @wthek/restify-middleware
 ```
+
+2. Middleware for Restify: [@wthek/restify-middleware](https://www.npmjs.com/package/@wthek/restify-middleware)
+
+```sh
+npm install @wthek/restify-middleware
+```
+
 
 ## ⏳ More Extensions Coming Soon!
 We are expanding the **WTHek** ecosystem with more official plugins to support various frameworks and logging tools.

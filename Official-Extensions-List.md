@@ -21,6 +21,12 @@ npm install @wthek/restify-middleware
 npm install @wthek/restify-middleware
 ```
 
+2. Middleware for Fastify: [@wthek/fastify-middleware](https://www.npmjs.com/package/@wthek/fastify-middleware)
+
+```sh
+npm install @wthek/fastify-middleware
+```
+
 
 ## ⏳ More Extensions Coming Soon!
 We are expanding the **WTHek** ecosystem with more official plugins to support various frameworks and logging tools.

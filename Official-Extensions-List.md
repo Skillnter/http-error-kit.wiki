@@ -21,7 +21,7 @@ npm install @wthek/restify-middleware
 npm install @wthek/restify-middleware
 ```
 
-2. Middleware for Fastify: [@wthek/fastify-middleware](https://www.npmjs.com/package/@wthek/fastify-middleware)
+3. Middleware for Fastify: [@wthek/fastify-middleware](https://www.npmjs.com/package/@wthek/fastify-middleware)
 
 ```sh
 npm install @wthek/fastify-middleware

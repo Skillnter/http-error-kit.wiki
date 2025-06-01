@@ -27,6 +27,12 @@ npm install @wthek/restify-middleware
 npm install @wthek/fastify-middleware
 ```
 
+4. Middleware for NestJS: [@wthek/nestjs-middleware](https://www.npmjs.com/package/@wthek/nestjs-middleware)
+
+```sh
+npm install @wthek/nestjs-middleware
+```
+
 
 ## ⏳ More Extensions Coming Soon!
 We are expanding the **WTHek** ecosystem with more official plugins to support various frameworks and logging tools.

@@ -33,6 +33,14 @@ npm install @wthek/fastify-middleware
 npm install @wthek/nestjs-middleware
 ```
 
+### Transformers
+
+1. Transformers for Zod: [@wthek/zod-transformer](https://www.npmjs.com/package/@wthek/zod-transformer)
+
+```sh
+npm install @wthek/zod-transformer
+```
+
 
 ## ⏳ More Extensions Coming Soon!
 We are expanding the **WTHek** ecosystem with more official plugins to support various frameworks and logging tools.

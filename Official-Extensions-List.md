@@ -41,6 +41,13 @@ npm install @wthek/nestjs-middleware
 npm install @wthek/zod-transformer
 ```
 
+### Interceptors
+
+1. Interceptors for Zod: [@wthek/zod-express-interceptor](https://www.npmjs.com/package/@wthek/zod-express-interceptor)
+
+```sh
+npm install @wthek/zod-express-interceptor
+```
 
 ## ⏳ More Extensions Coming Soon!
 We are expanding the **WTHek** ecosystem with more official plugins to support various frameworks and logging tools.

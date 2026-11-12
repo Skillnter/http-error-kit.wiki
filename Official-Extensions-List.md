@@ -39,6 +39,12 @@ npm install @wthek/nestjs-middleware
 npm install @wthek/hono-middleware
 ```
 
+6. Middleware for Koa: [@wthek/koa-middleware](https://www.npmjs.com/package/@wthek/koa-middleware)
+
+```sh
+npm install @wthek/koa-middleware
+```
+
 ### Transformers
 
 1. Transformers for Zod: [@wthek/zod-transformer](https://www.npmjs.com/package/@wthek/zod-transformer)

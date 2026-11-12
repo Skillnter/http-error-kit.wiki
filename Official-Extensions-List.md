@@ -33,6 +33,12 @@ npm install @wthek/fastify-middleware
 npm install @wthek/nestjs-middleware
 ```
 
+5. Middleware for Hono: [@wthek/hono-middleware](https://www.npmjs.com/package/@wthek/hono-middleware)
+
+```sh
+npm install @wthek/hono-middleware
+```
+
 ### Transformers
 
 1. Transformers for Zod: [@wthek/zod-transformer](https://www.npmjs.com/package/@wthek/zod-transformer)

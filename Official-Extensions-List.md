@@ -47,6 +47,12 @@ npm install @wthek/hono-middleware
 npm install @wthek/zod-transformer
 ```
 
+2. Transformers for Valibot: [@wthek/valibot-transformer](https://www.npmjs.com/package/@wthek/valibot-transformer)
+
+```sh
+npm install @wthek/valibot-transformer
+```
+
 ### Interceptors
 
 1. Interceptors for Zod: [@wthek/zod-express-interceptor](https://www.npmjs.com/package/@wthek/zod-express-interceptor)
